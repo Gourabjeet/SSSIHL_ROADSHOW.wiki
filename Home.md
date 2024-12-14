@@ -34,20 +34,3 @@ This is done to ensure the latest software is installed in system
 STEP 3:
 3.1 Run the command in the text editor as mentioned below
 
-#include<stdio.h>
-int main(){
-    int sum = 0, i, n;
-    printf("Enter the value of n = ");
-    scanf("%d",&n);
-    for(i = 1;i <= n;i++){
-       sum = sum + i;
-    }
-    printf("The Sum of numbers from 1 to %d is %d\n",n,sum);
-    return 0;
-}
-
-
-
-
-
- 
