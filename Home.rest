@@ -41,7 +41,7 @@ _STEP 2:_
 
 
 
-      `sudo apt install gedit`
+      sudo apt install gedit
 
 
 ![image](https://github.com/user-attachments/assets/7552ad4d-5c4f-4b74-89e8-d2ace7d74f2c)
@@ -50,7 +50,7 @@ This is done to ensure the latest software is installed in system
 
 **2.2 Run the command **
 
-      `gedit`
+      gedit
 
 
 ![Screenshot 2024-12-13 100939](https://github.com/user-attachments/assets/f072a956-d3f2-41cf-bae4-e9987d751c15)
