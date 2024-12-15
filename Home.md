@@ -50,7 +50,7 @@ This is done to ensure the latest software is installed in system
 
 **2.2 Run the command **
 
-   ` gedit`
+      `gedit`
 
 
 ![Screenshot 2024-12-13 100939](https://github.com/user-attachments/assets/f072a956-d3f2-41cf-bae4-e9987d751c15)
